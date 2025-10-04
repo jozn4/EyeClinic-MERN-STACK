@@ -1,0 +1,57 @@
+
+
+.logo{
+    font-size: 80px;
+    font-weight: 800;
+    color: black;
+    font-family:Gabriola;
+    
+}
+.container{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+/* padding: 0px 10px 0px 60px; */
+position: absolute;
+padding-left: 10%;
+padding-right: 10%;
+}
+.nav_link{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    padding-left: 120%;
+}
+
+.links{
+    text-decoration: none;
+    color: var(--text-light);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.links:hover{
+    color: teal;
+}
+.mainblock{
+    display: flex;
+    display: none;
+    background-color: white;
+    border-radius: 5px;
+    width: 150px;
+    height: 110px;  
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.9);
+    
+  
+}
+.linksss:hover .mainblock{
+    display: block;
+    position: absolute;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+   
+    
+}

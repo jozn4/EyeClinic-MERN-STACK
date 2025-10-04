@@ -1,0 +1,36 @@
+/* Styling for the profile card */
+.card {
+    max-width: 300px;
+    margin: auto;
+    text-align: center;
+    border-radius: 12px;
+    padding: 10px;
+    margin-top: 10px;
+    
+  }
+  .card h1{
+    color:  #1976d2;
+  }
+  
+  /* Box container inside the card */
+  .box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  /* Avatar styling */
+  .avatar {
+    width: 110px !important;
+    height: 110px !important;
+    border: 3px solid #1976d2;
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+  }
+  
+  .avatar:hover {
+    transform: scale(1.1);
+  }
+
+  

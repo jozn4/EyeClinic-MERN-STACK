@@ -1,0 +1,88 @@
+/* Styling for the profile card */
+.card {
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 100px;
+  
+}
+.card h1{
+  color:  #22676c;
+}
+
+/* Box container inside the card */
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Avatar styling */
+.avatar {
+  width: 110px !important;
+  height: 110px !important;
+  border: 3px solid #22676c;
+  transition: transform 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.avatar:hover {
+  transform: scale(1.1);
+}
+
+/* Text styles for name and address */
+.text {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Contact information style */
+.contact {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Modal styling for editing profile */
+.modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  width: 350px;
+  border-radius: 10px;
+}
+
+/* Button inside modal */
+button {
+  width: 10;
+  right: 10;
+}
+
+/* Modal for viewing profile picture */
+.imageModal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 250, 250, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Full-size profile image */
+.fullImage {
+  max-width: 70vw;
+  max-height: 70vh;
+  border-radius: 10px;
+}

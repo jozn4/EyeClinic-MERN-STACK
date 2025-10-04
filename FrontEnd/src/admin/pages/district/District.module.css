@@ -1,0 +1,45 @@
+.MainDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 700px;
+    gap: 30px;
+}
+
+.wrapper {
+    width: 400px;
+    color: black;
+    border-radius: 10px;
+}
+
+.wrapper h1 {
+    font-size: 36px;
+    color:blueviolet;
+}
+
+.inputbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    width: 100%;
+
+}
+.btnsub{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 10px 10px 10px;
+    
+}
+
+.SubDiv{
+width: 59% ;
+display: flex;
+justify-content: center; 
+
+}
+.head h1{
+    color:blueviolet ;
+}
